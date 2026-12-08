@@ -6,4 +6,18 @@ technologies:
 image: /assets/images/kirby.jpg
 toc: False
 ---
-We are dissecting a weedwacker. It has an engine, fuel tank, and a centrifugal clutch. 
+### Honda HHT25 (GX25) Carburetor & Subsystems
+
+We dissect a **Honda HHT25** handheld 4-stroke string trimmer (**GX25** engine) for **MAE 3230 (Introductory Fluid Mechanics)**, examining venturi airflow acceleration, static pressure drop, needle-valve fuel metering, Air–Fuel Ratio (AFR) behavior, and flywheel cooling airflow. For this project, I wrote the presentation script and collaborated with Aaron on the Air–Fuel Ratio (AFR) and needle-valve metering analysis, connecting physical throttle and metering movement to how air and fuel mass flow rates balance across operating conditions and where real-world flow behavior diverges from ideal predictions.
+
+## Teardown Video.
+
+[Watch Teardown Short on YouTube](https://youtube.com/shorts/2gmz9P0vBZY?feature=share)
+
+<iframe width="100%" height="420" src="https://www.youtube.com/embed/2gmz9P0vBZY" title="Team Bomb Weedwacker Teardown Video (FMD)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Analysis Video.
+
+[Watch Fluid Mechanical Dissection on YouTube](https://youtu.be/rWN6RVg6UTc)
+
+<iframe width="100%" height="420" src="https://www.youtube.com/embed/rWN6RVg6UTc" title="Team Bomb Weedwacker Fluid Mechanical Dissection" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

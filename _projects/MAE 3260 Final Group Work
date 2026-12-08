@@ -5,16 +5,16 @@ description:  Modelling of Satellites
 technologies: Gemini for Matlab, Matlab
 image: /assets/images/MATLAB SIM FOR 3260.jpg
 toc: False
-## Final Report
+### Single-Axis Satellite Attitude & Flexible Solar-Array Dynamics
 
-[Open Final Report (PDF)][def]{:target="_blank" rel="noopener"}
 
----
+We model the rotational attitude motion and flexible solar-panel vibrations of an Earth-pointing satellite in low Earth orbit. Follow along below to read the full report PDF and watch the MATLAB simulation.
 
-## Simulation Video
 
-[Watch Simulation on YouTube](https://youtu.be/eHUiZ85qpGE){:target="_blank" rel="noopener"}
+## Final Report.
+[Open Final Report (PDF)]({{ "/assets/satellite-final-report.pdf" | relative_url }})
 
-<iframe width="100%" height="420" src="https://youtu.be/eHUiZ85qpGE" title="Matlab Simulation Video for Final Groupwork MAE 3260" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+## Simulation Video.
+[Watch Simulation on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
 
-[def]:/assets/PDF/satellite-final-report.pdf
+<iframe width="100%" height="420" src="https://www.youtube.com/embed/YOUR_VIDEO_ID" frameborder="0" allowfullscreen></iframe>

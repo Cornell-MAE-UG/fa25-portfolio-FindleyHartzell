@@ -12,8 +12,7 @@ toc: false
 We model the rotational attitude motion and flexible solar-panel vibrations of an Earth-pointing satellite in low Earth orbit. Follow along below to read the full report PDF and watch the MATLAB simulation.
 
 ## Final Report.
-
-Please find the report attached [here]({{ "/assets/PDF/satellite-final-report.pdf" | relative_url }}).
+Please find the report [here]({{ "/assets/PDF/satellite-final-report1.pdf" | relative_url }}).
 
 ## Simulation Video.
 

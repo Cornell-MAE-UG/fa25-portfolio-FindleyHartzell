@@ -6,10 +6,5 @@ technologies: [Autodesk Fusion, ANSYS, Granta EduPack, Python]
 image: /assets/images/Torque Wrench.jpg
 toc: false
 ---
-
-### Non-Ratcheting 3/8-Inch Drive Torque Wrench (600 in-lbf)
-
-We design and analyze a non-ratcheting, $3/8\text{ in}$ drive horizontally indicating torque wrench rated for $\pm 600\text{ in-lbf}$ over $10^5$ cycles, comparing baseline M42 steel hand and FEA results against an improved **17-4PH (H1025)** stainless steel design ($L = 24.00\text{ in}$, $h = 0.42\text{ in}$, $b = 0.45\text{ in}$).
-
 ## Final Report.
 Please find the full report [here]({{ "/assets/PDF/MAE 3270 Last HW.pdf" | relative_url }}).

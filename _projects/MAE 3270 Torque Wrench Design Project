@@ -2,7 +2,7 @@
 layout: project
 title: MAE 3270 Torque Wrench Design Project
 description: 17-4PH (H1025) Torque Wrench Design, Hand & FEM Analysis
-technologies: [Autodesk Fusion, ANSYS, Granta EduPack, Python]
+technologies: [Autodesk Fusion, ANSYS, Granta EduPack, MATLAB]
 image: /assets/images/Torque Wrench.jpg
 toc: false
 ---
